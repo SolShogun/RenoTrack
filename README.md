@@ -17,5 +17,3 @@ Project and Expense are SwiftData models with a one-to-many relationship. SwiftU
 ## Credits
 Apple SwiftUI, SwiftData, Swift Charts and UniformTypeIdentifiers frameworks. Initial source and documentation generated with ChatGPT assistance; student should review, test, understand and adapt the code before submission, and follow course AI disclosure rules. Fictional sample data only.
 
-## Verification status
-Swift syntax parsed successfully in a Linux environment. Apple SDK compilation and simulator runtime testing have not been performed. See TEST_AND_SUBMIT.md for the required manual checks.
